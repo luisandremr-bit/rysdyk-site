@@ -1,0 +1,69 @@
+:root{--ink:#111312;--paper:#f2f0ea;--orange:#ed4d18;--lime:#c6d42b;--line:#d7d6cf}
+*{box-sizing:border-box}
+body{margin:0;font-family:"DM Sans",sans-serif;background:var(--paper);color:var(--ink)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif}
+input,textarea,select{font:400 14px "DM Sans";background:#fff;border:1px solid #d3d3cc;padding:12px;color:var(--ink);width:100%;border-radius:0;outline-color:var(--orange)}
+textarea{resize:vertical}
+label{display:flex;flex-direction:column;gap:6px;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#55574f}
+.btn{border:none;cursor:pointer;font:700 14px "DM Sans";padding:13px 22px;transition:.2s;letter-spacing:.3px}
+.btn-accent{background:var(--orange);color:#fff}
+.btn-accent:hover{filter:brightness(1.1)}
+.btn-save{background:var(--ink);color:#fff}
+.btn-save:hover{background:#2a2e2b}
+.btn-ghost{background:none;border:1px solid rgba(255,255,255,.3);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-danger{background:#b3261e;color:#fff}
+.btn-danger:hover{filter:brightness(1.15)}
+.btn small{opacity:.7;font-size:11px}
+
+/* Login */
+.login-screen{min-height:100vh;display:flex;align-items:center;justify-content:center;background:#121413}
+.login-card{width:400px;max-width:92vw;background:#1b1e1c;color:#f2f0ea;padding:42px 38px;border:1px solid rgba(255,255,255,.1)}
+.login-mark{width:32px;height:32px;transform:skew(-16deg);display:flex;gap:3px;align-items:end;margin-bottom:22px}
+.login-mark i{background:var(--orange);display:block;width:7px}
+.login-mark i:nth-child(1){height:12px}.login-mark i:nth-child(2){height:21px}.login-mark i:nth-child(3){height:29px}
+.login-card h1{font-size:30px;letter-spacing:2px;font-weight:800;margin-bottom:6px}
+.login-card>p{color:#9ea29b;font-size:13px;margin-bottom:26px}
+.login-card form{display:flex;flex-direction:column;gap:16px}
+.login-card label{color:#b9bcb3}
+.login-card input{background:#111312;border-color:rgba(255,255,255,.2);color:#fff}
+.login-card .btn-accent{width:100%}
+.form-msg{font-size:13px;font-weight:600;min-height:18px}
+.form-msg.error{color:#ff6b61}
+.form-msg.ok{color:#8fd14f}
+
+/* Painel */
+.admin-panel{min-height:100vh;display:flex;flex-direction:column}
+.admin-header{height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 4vw;background:#121413;color:#fff}
+.admin-brand{display:flex;align-items:center;gap:12px;font-family:"Barlow Condensed",sans-serif;font-size:24px;font-weight:800;letter-spacing:1px}
+.admin-brand .login-mark{margin:0;transform:scale(.85)}
+.admin-brand small{font-family:"DM Sans";font-size:9px;letter-spacing:3px;color:#9ea29b}
+.admin-header-actions{display:flex;gap:10px}
+.admin-main{flex:1;padding:44px 4vw 90px;max-width:1180px;width:100%;margin:0 auto}
+.admin-title h2{font-size:40px;font-weight:800;letter-spacing:.5px;margin-bottom:8px}
+.admin-title p{color:#666760;max-width:640px;line-height:1.6}
+.toolbar{display:flex;gap:12px;margin:30px 0 24px;flex-wrap:wrap}
+
+/* Cards de modelo */
+.models-list{display:flex;flex-direction:column;gap:22px}
+.model-card{background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(17,19,18,.05)}
+.model-card-head{display:flex;align-items:center;gap:14px;padding:16px 20px;border-bottom:1px solid var(--line);background:#faf9f5}
+.model-card-head b{font-family:"Barlow Condensed",sans-serif;font-size:20px;font-weight:800;letter-spacing:.4px;flex:1;text-transform:uppercase}
+.model-card-head .model-count{font-size:12px;color:#666760;background:#ecebe4;padding:5px 10px}
+.model-card-body{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:20px}
+@media(max-width:760px){.model-card-body{grid-template-columns:1fr}}
+.model-fields{display:flex;flex-direction:column;gap:14px}
+.model-photos{display:flex;flex-direction:column;gap:12px}
+.model-photos h4{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#666760}
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}
+.photo-thumb{position:relative;aspect-ratio:4/3;background:#e8e7e0;overflow:hidden;border:1px solid var(--line)}
+.photo-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.photo-thumb button{position:absolute;top:4px;right:4px;width:24px;height:24px;border:none;background:#b3261e;color:#fff;font-size:14px;line-height:1;cursor:pointer}
+.photo-thumb button:hover{filter:brightness(1.2)}
+.upload-hint{font-size:12px;color:#666760}
+.file-input{width:100%;padding:10px;border:1px dashed #b5b4ac;background:#faf9f5;cursor:pointer;font-size:13px;color:#55574f}
+
+/* Barra de salvar */
+.save-bar{position:fixed;left:0;right:0;bottom:0;background:#121413;color:#fff;display:flex;align-items:center;gap:18px;padding:14px 4vw;z-index:10}
+.save-bar .form-msg{margin-left:auto}

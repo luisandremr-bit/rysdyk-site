@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin | Rysdyk Implementos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <!-- ===== Tela de login ===== -->
+  <div class="login-screen" id="loginScreen">
+    <div class="login-card">
+      <span class="login-mark"><i></i><i></i><i></i></span>
+      <h1>PAINEL RYSDYK</h1>
+      <p>Acesso restrito à equipe interna.</p>
+      <form id="loginForm">
+        <label>Usuário<input name="user" type="text" autocomplete="username" placeholder="Usuário" required /></label>
+        <label>Senha<input name="pass" type="password" autocomplete="current-password" placeholder="Senha" required /></label>
+        <button class="btn btn-accent" type="submit">Entrar <span>→</span></button>
+        <p class="form-msg" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== Painel de edição ===== -->
+  <div class="admin-panel" id="adminPanel" hidden>
+    <header class="admin-header">
+      <div class="admin-brand"><span class="login-mark"><i></i><i></i><i></i></span><strong>RYSDYK <small>ADMIN</small></strong></div>
+      <div class="admin-header-actions">
+        <a class="btn btn-ghost" href="/" target="_blank">Ver site <b>↗</b></a>
+        <button class="btn btn-ghost" id="logoutBtn">Sair</button>
+      </div>
+    </header>
+
+    <main class="admin-main">
+      <div class="admin-title">
+        <h2>Carrossel de modelos</h2>
+        <p>Adicione, remova e edite os modelos. As fotos são enviadas para a pasta de cada modelo ao salvar.</p>
+      </div>
+
+      <div class="toolbar">
+        <button class="btn btn-accent" id="addModelBtn">+ Novo modelo</button>
+        <button class="btn btn-save" id="saveBtn">Salvar alterações <span>↓</span></button>
+      </div>
+
+      <div id="modelsList" class="models-list"></div>
+
+      <div class="save-bar">
+        <button class="btn btn-save" id="saveBtnBottom">Salvar alterações</button>
+        <p class="form-msg" id="saveMsg" aria-live="polite"></p>
+      </div>
+    </main>
+  </div>
+
+  <script src="carousel-data.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
